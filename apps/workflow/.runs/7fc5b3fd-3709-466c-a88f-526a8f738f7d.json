@@ -1,0 +1,493 @@
+{
+  "id": "7fc5b3fd-3709-466c-a88f-526a8f738f7d",
+  "status": "completed",
+  "created_at": "2026-12-02T11:01:36.483973+00:00",
+  "dataset": "Daily Steel Bottle",
+  "scenario": "normal",
+  "mode": "live",
+  "model": "deepseek-flash",
+  "progress": [
+    {
+      "stage": "parse",
+      "message": "读取商品 JSON 并建立事实索引",
+      "time": "2026-12-02T11:01:36.500139+00:00"
+    },
+    {
+      "stage": "plan",
+      "message": "按品类规划选购指南与购买决策页",
+      "time": "2026-12-02T11:01:36.502343+00:00"
+    },
+    {
+      "stage": "generate",
+      "message": "生成英文 Blog、详情页、FAQ 与 Meta",
+      "time": "2026-12-02T11:01:40.700392+00:00"
+    },
+    {
+      "stage": "review",
+      "message": "核对正文、FAQ 与 Meta 中的商品主张",
+      "time": "2026-12-02T11:02:09.885274+00:00"
+    },
+    {
+      "stage": "polish",
+      "message": "生成逐句改写建议",
+      "time": "2026-12-02T11:02:13.477636+00:00"
+    },
+    {
+      "stage": "verify",
+      "message": "核查 5 处改写，并复核全文结构",
+      "time": "2026-12-02T11:02:16.047637+00:00"
+    },
+    {
+      "stage": "export",
+      "message": "整理成稿、结构化数据与质检报告",
+      "time": "2026-12-02T11:02:17.629768+00:00"
+    }
+  ],
+  "result": {
+    "pages": {
+      "blog": {
+        "markdown": "# How to Choose a Reusable Water Bottle for Work and Everyday Travel\n\n## Start With Where the Bottle Will Actually Live\n\nMost bottle comparisons fail at the first step: shoppers rank features above habits. A bottle that sits on a desk for eight hours has different requirements from one that rides in a tote bag, gets refilled at a station, and gets carried on a day trip. Before you read another spec sheet, write down three things: where the bottle will be stored between uses, how you'll carry it, and where you'll refill it.\n\n## Material: What Stainless Steel Does and Doesn't Tell You\n\nA practical step: read the material spec, then re-read for insulation, interior finish and any leakage or warranty claim. If any of those are absent, that's your signal to ask before you buy rather than assume.\n\n## Capacity: Why 600 mL Is a Starting Point, Not a Rule\n\nCapacity is the spec people over-index on, usually in both directions — some shoppers assume bigger is better, others assume they need far less than they do. A useful way to reason about it is in refills rather than ounces.\n\nA quick rule of thumb for comparing: multiply your comfortable carry size by the number of refills you'll actually make. If the answer feels like a nuisance, size up; if the bottle feels heavy in your bag, size down and add a refill stop.\n\n## Lid and Opening: The Part You'll Interact With Most\n\nMatch the lid to the scenario. A screw-top is a reasonable choice for a desk bottle and a bag-carried bottle because there's nothing to flip open and snap shut. A bottle with a carry loop or handle matters more than the lid type if you'll be walking with it.\n\nWhen comparing, read the lid description for two details specifically: whether the opening is wide enough to fill from a standard fountain, and whether the lid has any small gaskets or seals that need separate cleaning. Both are small facts that shape whether you'll actually use the bottle.\n\n## Cleaning and Drying: Read the Care Instructions First\n\nCare instructions are the most-skipped part of a bottle listing and the most reliable predictor of whether a bottle stays pleasant to use. Bottles that require hand washing ask more of you, but they also avoid the heat and detergent cycles that some materials and finishes aren't designed for. Bottles marketed as dishwasher safe are the opposite trade-off.\n\nBefore buying, ask whether you'll really hand wash and air dry. If the answer is no, a bottle that demands it is a poor match regardless of how good the material is.\n\n## Fit Checks: Bags, Desks and Cup Holders\n\nFit is measured in millimetres and centimetres, and it's usually listed — or should be. Three checks cover most of it:\n\n- **Bag fit:** measure the height of your laptop sleeve or side pocket. A bottle taller than the pocket will lean or need to go in the main compartment, where it can press against other items.\n- **Cup holder fit:** measure the diameter of your car or stroller cup holder and compare it with the bottle's base diameter. Tapered bases fit more holders than straight-sided ones.\n- **Desk footprint:** a wide base is more stable on a desk but takes up more room next to a keyboard.\n\n## What $29 Buys in a Reusable Bottle\n\nA price around $29 sits in the middle of the reusable bottle market, above basic plastic and below premium insulated ranges. At that level, you're typically paying for a metal body, a serviceable lid, and a brand willing to state its materials clearly.\n\n## Worked Example: How the ORBIT Daily Steel Bottle Lines Up\n\nThe [ORBIT Daily Steel Bottle](/products/daily-steel-bottle) illustrates the framework above well — not because it wins, but because its listed details are specific enough to check against each step.\n\nStart with the scenario. ORBIT lists office desk, daily commute and day trips as intended uses, which is the same trio this guide has been testing against. The material is stainless steel, so the flavor-retention and shatter concerns above are addressed at the material level, while temperature performance and interior finish remain things to confirm with the brand rather than infer.\n\nThe care line is the one to read carefully: hand wash, and allow all parts to dry completely. That's a clear commitment to a routine, and it's the point to check against your own habits before ordering. Two colors won't suit every taste, and the single capacity means it's not a one-bottle answer for everyone.\n\n## Common Mistakes When Comparing Bottles\n\n- **Assuming steel means insulated.** Material and insulation are separate specs. Confirm both.\n- **Buying for the biggest capacity.** A heavy bottle you leave at home solves nothing.\n- **Ignoring the lid.** It's the part you touch every time, and the hardest to clean.\n- **Skipping care instructions.** Hand wash and full drying are real time commitments.\n- **Assuming leak resistance.** Unless the listing says the lid seals, treat leak-proofness as unconfirmed and ask.\n- **Assuming a dishwasher is fine.** Only use it if the care instructions explicitly allow it.\n- **Trusting a return policy you haven't read.** Check it on the retailer's page before you order.\n\nUse the checklist in the fit section plus the four-part price comparison above, and you'll have a shortlist you can decide on in a single sitting.\n\n## FAQ\n\n### Is stainless steel better than plastic or glass for an everyday bottle?\nIt depends on your priorities. Steel resists shattering and generally doesn't hold flavors the way some plastics can; glass is easy to clean but heavier and breakable. Compare care needs, not just material.\n\n### What size water bottle is right for an office day?\nThink in refills rather than ounces. A mid-size bottle of roughly 600 mL covers a couple of refill trips on a typical desk day. Size up if refill points are far away.\n\n### How do I know if a bottle will fit in my bag or cup holder?\nMeasure your pocket height and cup holder diameter, then compare with the bottle's listed height, base diameter, and weight. If those specs are missing, ask the seller before ordering.\n\n### Does a screw-top lid matter, or is it just preference?\nIt matters for upkeep. Screw-top lids have fewer moving parts and are generally simpler to clean than flip valves. Match the lid to whether you drink at a desk or while walking.\n\n### Why does hand washing and full drying matter for steel bottles?\nSome steel bottles and finishes aren't designed for dishwasher heat, and sealing a damp bottle can leave a stale smell. Follow the stated care instructions and let all parts air dry.\n\n### Should I pay $29 for a reusable water bottle?\nThat's a mid-market price. Judge it by material, capacity, lid simplicity and care requirements rather than the number alone. A bottle that fits your routine is better value than a cheaper one you stop using.\n\n### Can one bottle cover office, commute and day trips?\nOften, yes — if capacity and lid suit all three. A mid-size screw-top bottle is a reasonable compromise, but check that it fits your bag and that its capacity carries you through a day trip.\n\n## Frequently asked questions\n\n### Is stainless steel better than plastic or glass for an everyday bottle?\n\nIt depends on priorities. Steel resists shattering and generally doesn't hold flavors like some plastics; glass cleans easily but is heavier and breakable. Compare care needs, not just material.\n\n### What size water bottle is right for an office day?\n\nThink in refills rather than ounces. A mid-size bottle of roughly 600 mL covers a couple of refill trips on a typical desk day. Size up if refill points are far away.\n\n### How do I know if a bottle will fit in my bag or cup holder?\n\nMeasure your pocket height and cup holder diameter, then compare with the bottle's listed height, base diameter and weight. If those specs are missing, ask the seller before ordering.\n\n### Does a screw-top lid matter, or is it just preference?\n\nIt matters for upkeep. Screw-top lids have fewer moving parts and are generally simpler to clean than flip valves. Match the lid to whether you drink at a desk or while walking.\n\n### Why does hand washing and full drying matter for steel bottles?\n\nSome steel bottles and finishes aren't designed for dishwasher heat, and sealing a damp bottle can leave a stale smell. Follow the stated care instructions and let all parts air dry.\n\n### Should I pay $29 for a reusable water bottle?\n\nThat's a mid-market price. Judge it by material, capacity, lid simplicity and care requirements rather than the number alone. A bottle that fits your routine is better value than a cheaper one you stop using.\n\n### Can one bottle cover office, commute and day trips?\n\nOften, yes — if capacity and lid suit all three. A mid-size screw-top bottle is a reasonable compromise, but check that it fits your bag and that its capacity carries you through a day trip.",
+        "path": "/blog/how-to-choose-a-water-bottle",
+        "word_count": 1485,
+        "faq_count": 7,
+        "meta_title": "How to Choose a Reusable Water Bottle for Work",
+        "meta_description": "A practical buying guide to reusable water bottles for desk, commute and day trips: material, capacity, lid, cleaning and fit checks, with a worked example.",
+        "json_ld": {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "headline": "How to Choose a Reusable Water Bottle for Work and Everyday Travel",
+          "description": "A practical buying guide to reusable water bottles for desk, commute and day trips: material, capacity, lid, cleaning and fit checks, with a worked example.",
+          "inLanguage": "en"
+        }
+      },
+      "product": {
+        "markdown": "# ORBIT Daily Steel Bottle: Is It the Right Everyday Bottle for You?\n\n## At a Glance: Specs That Decide the Purchase\n\nThis is a mid-price stainless steel bottle sized for a working day. The short version: 600 mL, stainless steel body, screw-top lid, two colors, $29 USD, hand wash only. Those five details are what any buying decision has to be built on. Anything beyond them — insulation performance, seal tightness, durability over years, sizing, returns — should be confirmed with the retailer rather than assumed.\n\n## Built for Office Desks, Commutes and Day Trips\n\nORBIT lists three intended scenarios: office desk, daily commute and day trips. That tells you where the bottle is meant to fit, not how well it performs in each. It points to a design brief aimed at one everyday bottle rather than a specialist flask. If your routine looks like those three settings, the brief matches. If you need a bottle for gym sessions, hot beverages or extended hiking, the listed scenarios suggest you look at options built for those instead.\n\n## Confirmed specifications\n\n- Product type: reusable water bottle\n- Material: stainless steel\n- Capacity: 600 mL\n- Lid: screw-top lid\n- Colors: Forest Green, Silver\n- Price: USD 29\n- Care: Hand wash; allow all parts to dry completely.\n- Intended use: office desk, daily commute, day trips\n\n## Frequently asked questions\n\n### What are the ORBIT Daily Steel Bottle's key specs and price?\n\nIt's a 600 mL stainless steel bottle with a screw-top lid in Forest Green or Silver, priced at $29 USD, hand wash only with full drying of all parts.\n\n### Is 600 mL enough for a workday?\n\nIt depends on refill access. 600 mL is a mid-size bottle suited to a couple of refill trips across a desk day; if refill points are far away, consider a larger bottle.\n\n### Will it suit my commute bag?\n\nCheck the listed height and diameter against your bag pocket. Carry style and leak resistance aren't stated, so confirm both with the retailer before packing it alongside a laptop.",
+        "path": "/products/daily-steel-bottle",
+        "word_count": 329,
+        "faq_count": 3,
+        "meta_title": "ORBIT Daily Steel Bottle Review: 600 mL Stainless Steel",
+        "meta_description": "The ORBIT Daily Steel Bottle is a 600 mL stainless steel water bottle with a screw-top lid, two colors and a $29 price. See who it suits and what to verify first.",
+        "json_ld": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Daily Steel Bottle",
+          "sku": "ORB-201",
+          "category": "drinkware/reusable-water-bottle",
+          "brand": {
+            "@type": "Brand",
+            "name": "ORBIT"
+          },
+          "description": "The ORBIT Daily Steel Bottle is a 600 mL stainless steel water bottle with a screw-top lid, two colors and a $29 price. See who it suits and what to verify first.",
+          "material": "stainless steel",
+          "color": "Forest Green, Silver",
+          "offers": {
+            "@type": "Offer",
+            "price": 29,
+            "priceCurrency": "USD"
+          }
+        }
+      }
+    },
+    "plan": {
+      "blog": {
+        "angle": "Category-level buying guide: teach shoppers how to evaluate a reusable water bottle for desk, commute and day-trip use — sizing, material, lid and cleaning trade-offs — with ORBIT Daily Steel Bottle as a worked example, not a performance claim.",
+        "headings": [
+          "How to Choose a Reusable Water Bottle for Work and Everyday Travel",
+          "Start With Where the Bottle Will Actually Live",
+          "Material: What Stainless Steel Does and Doesn't Tell You",
+          "Capacity: Why 600 mL Is a Starting Point, Not a Rule",
+          "Lid and Opening: The Part You'll Interact With Most",
+          "Cleaning and Drying: Read the Care Instructions First",
+          "Fit Checks: Bags, Desks and Cup Holders",
+          "What $29 Buys in a Reusable Bottle",
+          "Worked Example: How the ORBIT Daily Steel Bottle Lines Up",
+          "Common Mistakes When Comparing Bottles",
+          "FAQ"
+        ],
+        "questions": [
+          "Is stainless steel better than plastic or glass for an everyday bottle?",
+          "What size water bottle is right for an office day?",
+          "How do I know if a bottle will fit in my bag or cup holder?",
+          "Does a screw-top lid matter, or is it just preference?",
+          "Why does hand washing and full drying matter for steel bottles?",
+          "Should I pay $29 for a reusable water bottle?",
+          "Can one bottle cover office, commute and day trips?"
+        ]
+      },
+      "product": {
+        "angle": "Purchase-decision page for the ORBIT Daily Steel Bottle: who it suits across the three confirmed scenarios, what the specs mean in practice, and what to check before buying — no performance, stock or durability promises.",
+        "headings": [
+          "ORBIT Daily Steel Bottle: Is It the Right Everyday Bottle for You?",
+          "At a Glance: Specs That Decide the Purchase",
+          "Built for Office Desks, Commutes and Day Trips",
+          "600 mL Stainless Steel: What It Means for Your Day",
+          "Screw-Top Lid and Two Colors",
+          "Care and Drying: What You're Signing Up For",
+          "Who Should Choose This Bottle — and Who Should Look Elsewhere",
+          "Before You Buy: Checks to Make",
+          "FAQ"
+        ],
+        "questions": [
+          "What are the ORBIT Daily Steel Bottle's key specs and price?",
+          "Is 600 mL enough for a workday?",
+          "Will it suit my commute bag?",
+          "Is the screw-top lid easy to clean?",
+          "What colors are available?",
+          "Is the ORBIT Daily Steel Bottle worth $29?",
+          "What should I confirm before ordering?"
+        ]
+      }
+    },
+    "missing": [],
+    "issues": [],
+    "checks": [
+      {
+        "id": "blog.words",
+        "label": "Blog · 英文词数",
+        "passed": true,
+        "detail": "1485 词，要求 1200–1500 词"
+      },
+      {
+        "id": "blog.headings",
+        "label": "Blog · 标题结构",
+        "passed": true,
+        "detail": "使用一个 H1，正文和 FAQ 使用 H2"
+      },
+      {
+        "id": "blog.faq",
+        "label": "Blog · FAQ",
+        "passed": true,
+        "detail": "7 组，要求至少 3 组"
+      },
+      {
+        "id": "blog.link",
+        "label": "Blog · 商品站内链接",
+        "passed": true,
+        "detail": "/products/daily-steel-bottle"
+      },
+      {
+        "id": "product.words",
+        "label": "详情页 · 英文词数",
+        "passed": true,
+        "detail": "329 词，要求 250–400 词"
+      },
+      {
+        "id": "product.headings",
+        "label": "详情页 · 标题结构",
+        "passed": true,
+        "detail": "使用一个 H1，正文和 FAQ 使用 H2"
+      },
+      {
+        "id": "product.faq",
+        "label": "详情页 · FAQ",
+        "passed": true,
+        "detail": "3 组，要求至少 3 组"
+      },
+      {
+        "id": "facts.coverage",
+        "label": "详情页规格覆盖",
+        "passed": true,
+        "detail": "已覆盖确认规格"
+      },
+      {
+        "id": "facts.supported",
+        "label": "无依据商品主张",
+        "passed": true,
+        "detail": "核对 16 条主张"
+      },
+      {
+        "id": "facts.sources",
+        "label": "证据引用有效性",
+        "passed": true,
+        "detail": "引用须能定位到商品 JSON 字段"
+      },
+      {
+        "id": "facts.traceability",
+        "label": "商品事实追溯",
+        "passed": true,
+        "detail": "16 条已找到来源，要求至少 5 条"
+      },
+      {
+        "id": "style.examples",
+        "label": "英文润色示例",
+        "passed": true,
+        "detail": "5 组改写通过复核"
+      },
+      {
+        "id": "geo.jsonld",
+        "label": "GEO · JSON-LD",
+        "passed": true,
+        "detail": "BlogPosting 与 Product 已按确认字段生成"
+      }
+    ],
+    "claims": [
+      {
+        "page": "product",
+        "quote": "Product type: reusable water bottle",
+        "paths": [
+          "product.facts.type"
+        ],
+        "verdict": "supported",
+        "reason": "Rendered directly from the supplied JSON."
+      },
+      {
+        "page": "product",
+        "quote": "Material: stainless steel",
+        "paths": [
+          "product.facts.material"
+        ],
+        "verdict": "supported",
+        "reason": "Rendered directly from the supplied JSON."
+      },
+      {
+        "page": "product",
+        "quote": "Capacity: 600 mL",
+        "paths": [
+          "product.facts.capacity"
+        ],
+        "verdict": "supported",
+        "reason": "Rendered directly from the supplied JSON."
+      },
+      {
+        "page": "product",
+        "quote": "Lid: screw-top lid",
+        "paths": [
+          "product.facts.lid"
+        ],
+        "verdict": "supported",
+        "reason": "Rendered directly from the supplied JSON."
+      },
+      {
+        "page": "product",
+        "quote": "Colors: Forest Green, Silver",
+        "paths": [
+          "product.facts.colors"
+        ],
+        "verdict": "supported",
+        "reason": "Rendered directly from the supplied JSON."
+      },
+      {
+        "page": "product",
+        "quote": "Price: USD 29",
+        "paths": [
+          "product.facts.price.value",
+          "product.facts.price.currency"
+        ],
+        "verdict": "supported",
+        "reason": "Rendered directly from the supplied JSON."
+      },
+      {
+        "page": "product",
+        "quote": "Care: Hand wash; allow all parts to dry completely.",
+        "paths": [
+          "product.facts.care"
+        ],
+        "verdict": "supported",
+        "reason": "Rendered directly from the supplied JSON."
+      },
+      {
+        "page": "product",
+        "quote": "Intended use: office desk, daily commute, day trips",
+        "paths": [
+          "product.target_scenarios"
+        ],
+        "verdict": "supported",
+        "reason": "Rendered directly from the supplied JSON."
+      },
+      {
+        "page": "product",
+        "quote": "ORBIT lists three intended scenarios: office desk, daily commute and day trips.",
+        "paths": [
+          "product.target_scenarios"
+        ],
+        "verdict": "supported",
+        "reason": "The target scenarios match the sourced catalog values."
+      },
+      {
+        "page": "product",
+        "quote": "This is a mid-price stainless steel bottle sized for a working day.",
+        "paths": [
+          "product.facts.material"
+        ],
+        "verdict": "supported",
+        "reason": "Stainless steel material is confirmed by F006; 'mid-price' and 'working day' are framing."
+      },
+      {
+        "page": "product",
+        "quote": "600 mL, stainless steel body, screw-top lid, two colors, $29 USD, hand wash only.",
+        "paths": [
+          "product.facts.capacity",
+          "product.facts.material",
+          "product.facts.lid",
+          "product.facts.colors",
+          "product.facts.price.value",
+          "product.facts.price.currency",
+          "product.facts.care"
+        ],
+        "verdict": "supported",
+        "reason": "All listed specs match the fact catalog: capacity, material, lid, colors, price and care."
+      },
+      {
+        "page": "product",
+        "quote": "It's a 600 mL stainless steel bottle with a screw-top lid in Forest Green or Silver, priced at $29 USD, hand wash only with full drying of all parts.",
+        "paths": [
+          "product.facts.capacity",
+          "product.facts.material",
+          "product.facts.lid",
+          "product.facts.colors",
+          "product.facts.price.value",
+          "product.facts.price.currency",
+          "product.facts.care"
+        ],
+        "verdict": "supported",
+        "reason": "All stated specs and care instructions match the fact catalog."
+      },
+      {
+        "page": "blog",
+        "quote": "ORBIT lists office desk, daily commute and day trips as intended uses",
+        "paths": [
+          "product.target_scenarios"
+        ],
+        "verdict": "supported",
+        "reason": "Intended uses match F004."
+      },
+      {
+        "page": "blog",
+        "quote": "The material is stainless steel",
+        "paths": [
+          "product.facts.material"
+        ],
+        "verdict": "supported",
+        "reason": "Material matches F006."
+      },
+      {
+        "page": "blog",
+        "quote": "hand wash, and allow all parts to dry completely",
+        "paths": [
+          "product.facts.care"
+        ],
+        "verdict": "supported",
+        "reason": "Care instructions match F012."
+      },
+      {
+        "page": "blog",
+        "quote": "Two colors won't suit every taste, and the single capacity means it's not a one-bottle answer for everyone.",
+        "paths": [
+          "product.facts.colors",
+          "product.facts.capacity"
+        ],
+        "verdict": "supported",
+        "reason": "Two colors and a single 600 mL capacity are confirmed by F009 and F007; the rest is opinion."
+      }
+    ],
+    "edits": [
+      {
+        "page": "blog",
+        "before": "Most bottle comparisons go wrong at the first step: shoppers rank features before they rank habits.",
+        "after": "Most bottle comparisons fail at the first step: shoppers rank features above habits.",
+        "reason": "Trims a formulaic 'go wrong at' opening and a repeated 'rank...rank' construction."
+      },
+      {
+        "page": "blog",
+        "before": "A practical comparison step: read the product page for the material, then read it twice more for insulation, interior finish, and any leakage or warranty claim.",
+        "after": "A practical step: read the material spec, then re-read for insulation, interior finish and any leakage or warranty claim.",
+        "reason": "Removes the repetitive 'read it twice more' phrasing and a colon-led transition."
+      },
+      {
+        "page": "blog",
+        "before": "Before buying, ask yourself honestly whether you'll hand wash and air dry.",
+        "after": "Before buying, ask whether you'll really hand wash and air dry.",
+        "reason": "Drops the stock 'ask yourself honestly' opener while keeping the meaning."
+      },
+      {
+        "page": "blog",
+        "before": "The [ORBIT Daily Steel Bottle](/products/daily-steel-bottle) is a useful illustration of the framework above — not because it wins, but because its listed details are specific enough to compare against each step.",
+        "after": "The [ORBIT Daily Steel Bottle](/products/daily-steel-bottle) illustrates the framework above well — not because it wins, but because its listed details are specific enough to check against each step.",
+        "reason": "Shortens a lengthy 'useful illustration...' transition and varies the verb."
+      },
+      {
+        "page": "product",
+        "before": "What it does show is a design brief aimed at a single everyday bottle rather than a specialist flask.",
+        "after": "It points to a design brief aimed at one everyday bottle rather than a specialist flask.",
+        "reason": "Replaces the wordy 'What it does show is' construction with a direct clause."
+      }
+    ],
+    "trace": [
+      {
+        "action": "complete_review",
+        "paths": [],
+        "summary": "已通过核查，进入润色。"
+      }
+    ],
+    "revisions": 0,
+    "mode": "live"
+  },
+  "error": null,
+  "input": {
+    "dataset_id": "B_ORBIT_Water_Bottle",
+    "brand": {
+      "name": "ORBIT",
+      "description": "Fictional everyday carry brand for assessment only"
+    },
+    "product": {
+      "id": "ORB-201",
+      "name": "Daily Steel Bottle",
+      "category": "drinkware/reusable-water-bottle",
+      "facts": {
+        "type": "reusable water bottle",
+        "material": "stainless steel",
+        "capacity": "600 mL",
+        "lid": "screw-top lid",
+        "colors": [
+          "Forest Green",
+          "Silver"
+        ],
+        "price": {
+          "value": 29,
+          "currency": "USD"
+        },
+        "care": "Hand wash; allow all parts to dry completely."
+      },
+      "target_scenarios": [
+        "office desk",
+        "daily commute",
+        "day trips"
+      ]
+    },
+    "target_audience": "English-speaking shoppers comparing reusable water bottles for everyday use",
+    "content_requests": {
+      "language": "en",
+      "blog": {
+        "type": "buying_guide",
+        "topic": "How to Choose a Reusable Water Bottle for Work and Everyday Travel",
+        "target_words": [
+          600,
+          800
+        ]
+      },
+      "product_page": {
+        "type": "product_detail",
+        "target_words": [
+          250,
+          400
+        ]
+      }
+    },
+    "suggested_paths": {
+      "blog": "/blog/how-to-choose-a-water-bottle",
+      "product_page": "/products/daily-steel-bottle"
+    },
+    "unsupported_claims": [
+      "keeps drinks cold for 24 hours",
+      "leakproof",
+      "dishwasher safe",
+      "BPA-free certification",
+      "lifetime warranty",
+      "stock availability",
+      "verified reviews"
+    ],
+    "test_scenarios": {
+      "normal": "Swap this JSON in place of the LUMA JSON and run the same system. Content structure and buying factors should adapt to drinkware, without writing product-specific code."
+    }
+  }
+}

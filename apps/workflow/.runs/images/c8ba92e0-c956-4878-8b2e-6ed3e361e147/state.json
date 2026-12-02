@@ -1,0 +1,162 @@
+{
+  "run_id": "c8ba92e0-c956-4878-8b2e-6ed3e361e147",
+  "product": {
+    "id": "LUMA-001",
+    "name": "Everyday Linen Shirt",
+    "brand": "LUMA",
+    "category": "apparel/shirt",
+    "colors": [
+      "White",
+      "Light Blue"
+    ],
+    "scenes": [
+      "work and commute",
+      "travel"
+    ],
+    "visual_facts": {
+      "type": "gender-neutral long-sleeve shirt",
+      "material": "100% linen",
+      "fit": "relaxed fit"
+    }
+  },
+  "source_mode": "live",
+  "titles": {
+    "blog": "How to Choose a Linen Shirt for Work, Travel, and Everyday Wear",
+    "product": "Everyday Linen Shirt: 100% Linen for Commute, Travel and Weekends"
+  },
+  "headings": {
+    "blog": [
+      "What to look for in a linen shirt for work, travel, and weekends",
+      "Start with the job the shirt has to do",
+      "Why 100% linen behaves the way it does",
+      "Material: reading a linen label and what to ask",
+      "Fit: relaxed does not mean oversized",
+      "Capacity: does one linen shirt cover three scenarios?",
+      "Work and commute: what a linen shirt must clear",
+      "Travel: what to pack around a linen shirt",
+      "Weekends: the lowest-effort use case",
+      "Cleaning and care: the factor buyers underestimate",
+      "Color and size choices that extend wear",
+      "Where the Everyday Linen Shirt fits this checklist",
+      "Frequently asked questions",
+      "Frequently asked questions"
+    ],
+    "product": [
+      "The short answer",
+      "What you get: confirmed details",
+      "Fit: who relaxed fit works for",
+      "Confirmed specifications",
+      "Frequently asked questions"
+    ]
+  },
+  "versions": [
+    {
+      "id": "599dc5d3-b381-4594-a771-d02d77a4fed4",
+      "kind": "product",
+      "action": "product",
+      "number": 1,
+      "status": "completed",
+      "progress": "等待人工审核",
+      "error": null,
+      "created_at": "2026-12-02T11:03:05.285631+00:00",
+      "color": "Light Blue",
+      "scene": null,
+      "width": 1536,
+      "height": 1536,
+      "reference_id": null,
+      "issue": null,
+      "instruction": null,
+      "prompt": "Create a 1:1 ecommerce studio image for 'Everyday Linen Shirt: 100% Linen for Commute, Travel and Weekends'. Item: Everyday Linen Shirt. Category: apparel/shirt. Confirmed visual specifications: type: gender-neutral long-sleeve shirt, material: 100% linen, fit: relaxed fit. The item must be Light Blue. Show one item. Do not add logos, lettering, unlisted accessories, certifications, or performance claims. Use a restrained neutral background, even lighting and a clear front-facing view. Show the entire item with space at all edges and render the material texture clearly.",
+      "parameters": {
+        "model": "doubao-seedream-5-5-261028",
+        "size": "1536x1536",
+        "response_format": "b64_json",
+        "watermark": true,
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "caption": "AI-generated illustration of the Light Blue Everyday Linen Shirt on a neutral studio background.",
+      "alt": "Light Blue Everyday Linen Shirt on a neutral studio background.",
+      "approved_at": "2026-12-02T11:04:29.988470+00:00",
+      "provider_model": "doubao-seedream-5-5-261028",
+      "request_id": "0217962093863155552744832429bb942bf603259031d87b89bbb",
+      "received_size": [
+        1536,
+        1536
+      ]
+    },
+    {
+      "id": "48c0b540-f829-423b-80ba-8c065c7249da",
+      "kind": "product",
+      "action": "revise",
+      "number": 2,
+      "status": "completed",
+      "progress": "等待人工审核",
+      "error": null,
+      "created_at": "2026-12-02T11:04:04.968852+00:00",
+      "color": "Light Blue",
+      "scene": null,
+      "width": 1536,
+      "height": 1536,
+      "reference_id": "599dc5d3-b381-4594-a771-d02d77a4fed4",
+      "issue": "胸口口袋太单调",
+      "instruction": "胸口口袋加朵小花",
+      "prompt": "Edit the supplied AI reference image. Item: Everyday Linen Shirt. Category: apparel/shirt. Confirmed visual specifications: type: gender-neutral long-sleeve shirt, material: 100% linen, fit: relaxed fit. The item must be Light Blue. Show one item. Do not add logos, lettering, unlisted accessories, certifications, or performance claims. Preserve the design, silhouette, material appearance, and studio framing. Review finding: 胸口口袋太单调. Requested visual correction: 胸口口袋加朵小花. Apply the correction without changing the confirmed specifications. Keep the entire item in the square frame.",
+      "parameters": {
+        "model": "doubao-seedream-5-5-261028",
+        "size": "1536x1536",
+        "response_format": "b64_json",
+        "watermark": true,
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "caption": "AI-generated illustration of the Light Blue Everyday Linen Shirt on a neutral studio background.",
+      "alt": "Light Blue Everyday Linen Shirt on a neutral studio background.",
+      "approved_at": "2026-12-02T11:04:33.268719+00:00",
+      "provider_model": "doubao-seedream-5-5-261028",
+      "request_id": "021796209446012a4e9834ccb74a98073c5861790173f94599f8f",
+      "received_size": [
+        1536,
+        1536
+      ]
+    },
+    {
+      "id": "7fd1ffc5-9d27-4529-b421-a66fab37d7b1",
+      "kind": "banner",
+      "action": "banner",
+      "number": 1,
+      "status": "completed",
+      "progress": "等待人工审核",
+      "error": null,
+      "created_at": "2026-12-02T11:04:35.835038+00:00",
+      "color": "White",
+      "scene": "work and commute",
+      "width": 1920,
+      "height": 1080,
+      "reference_id": "48c0b540-f829-423b-80ba-8c065c7249da",
+      "issue": null,
+      "instruction": null,
+      "prompt": "Create a 16:9 editorial hero for 'How to Choose a Linen Shirt for Work, Travel, and Everyday Wear' in this setting: work and commute. Editorial section: What to look for in a linen shirt for work, travel, and weekends. Item: Everyday Linen Shirt. Category: apparel/shirt. Confirmed visual specifications: type: gender-neutral long-sleeve shirt, material: 100% linen, fit: relaxed fit. The item must be White. Show one item. Do not add logos, lettering, unlisted accessories, certifications, or performance claims. Use the supplied approved image as the design reference. Match the visible construction, silhouette and material appearance. Change the color and setting as specified. Use natural light, an uncluttered composition, and space for an editorial crop.",
+      "parameters": {
+        "model": "doubao-seedream-5-5-261028",
+        "size": "1920x1080",
+        "response_format": "b64_json",
+        "watermark": true,
+        "output_format": "png",
+        "background": "opaque"
+      },
+      "caption": "AI-generated illustration of the White Everyday Linen Shirt in a commuting scene.",
+      "alt": "White Everyday Linen Shirt in a commuting scene.",
+      "approved_at": null,
+      "provider_model": "doubao-seedream-5-5-261028",
+      "request_id": "021796209476876bceb0a25b1bfb8c7b2b2aaa5615e4b58e279de",
+      "received_size": [
+        1920,
+        1080
+      ]
+    }
+  ],
+  "approved_product_id": "48c0b540-f829-423b-80ba-8c065c7249da",
+  "approved_banner_id": null,
+  "ai_label": "AI 视觉示意"
+}

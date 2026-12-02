@@ -1,0 +1,20 @@
+[project]
+name = "geo-workflow"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115,<1",
+    "httpx>=0.28,<1",
+    "langchain-openai>=1,<2",
+    "langgraph>=1,<2",
+    "markdown-it-py>=3,<5",
+    "openai>=3,<4",
+    "pillow>=11,<14",
+    "uvicorn>=0.34,<1",
+]
+
+[dependency-groups]
+dev = ["pytest>=8,<10"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

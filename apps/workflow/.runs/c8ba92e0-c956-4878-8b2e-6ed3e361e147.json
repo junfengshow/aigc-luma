@@ -1,0 +1,512 @@
+{
+  "id": "c8ba92e0-c956-4878-8b2e-6ed3e361e147",
+  "status": "completed",
+  "created_at": "2026-12-02T11:00:18.919040+00:00",
+  "dataset": "Everyday Linen Shirt",
+  "scenario": "normal",
+  "mode": "live",
+  "model": "deepseek-flash",
+  "progress": [
+    {
+      "stage": "parse",
+      "message": "读取商品 JSON 并建立事实索引",
+      "time": "2026-12-02T11:00:18.938545+00:00"
+    },
+    {
+      "stage": "plan",
+      "message": "按品类规划选购指南与购买决策页",
+      "time": "2026-12-02T11:00:18.940701+00:00"
+    },
+    {
+      "stage": "generate",
+      "message": "生成英文 Blog、详情页、FAQ 与 Meta",
+      "time": "2026-12-02T11:00:24.196790+00:00"
+    },
+    {
+      "stage": "review",
+      "message": "核对正文、FAQ 与 Meta 中的商品主张",
+      "time": "2026-12-02T11:00:51.383921+00:00"
+    },
+    {
+      "stage": "polish",
+      "message": "生成逐句改写建议",
+      "time": "2026-12-02T11:00:53.602039+00:00"
+    },
+    {
+      "stage": "verify",
+      "message": "核查 5 处改写，并复核全文结构",
+      "time": "2026-12-02T11:00:56.167095+00:00"
+    },
+    {
+      "stage": "export",
+      "message": "整理成稿、结构化数据与质检报告",
+      "time": "2026-12-02T11:00:57.827585+00:00"
+    }
+  ],
+  "result": {
+    "pages": {
+      "blog": {
+        "markdown": "# How to Choose a Linen Shirt for Work, Travel, and Everyday Wear\n\n## What to look for in a linen shirt for work, travel, and weekends\n\nA linen shirt is not a shortcut to looking polished. It is a fabrication with real trade-offs: air movement and texture on one side, visible creasing and a care routine on the other. The useful question is not \"is linen good?\" but \"which linen shirt survives my actual week?\" This guide walks through the checks that decide that, using commute, travel, and weekend wear as the three test cases.\n\n## Start with the job the shirt has to do\n\nA quick weighting exercise helps. Rank work, travel, and weekends from most to least important, then use that ranking to decide how much creasing you will tolerate and how much care effort you are willing to take on.\n\n## Why 100% linen behaves the way it does\n\nThe honest expectation: linen will show wear marks by afternoon, and it will soften with repeated washing. Plan for the crease instead of fighting it. If you need a shirt that looks identical at 8 a.m. and 6 p.m., linen is the wrong tool — and no amount of styling fixes that.\n\n## Material: reading a linen label and what to ask\n\n- What is the exact fibre content, and is it a single fibre or a blend?\n- Is the weave described as lightweight or midweight?\n- Is the shirt lined anywhere, or is it single-layer throughout?\n- What does the brand recommend for care, and does that match your routine?\n\n## Fit: relaxed does not mean oversized\n\nSince fit labels vary between brands, treat any size chart as a starting point and confirm return or exchange terms before ordering. Do not assume you should size down in linen without checking; some shoppers prefer more room in a low-stretch fabric, others prefer less. Neither is a rule.\n\n## Capacity: does one linen shirt cover three scenarios?\n\nThink of it as a three-way overlap rather than a universal shirt. Score each scenario out of five, honestly, before you commit to buying one shirt instead of two.\n\n## Work and commute: what a linen shirt must clear\n\nStart with the dress code, not the shirt. Many business-casual offices accept a collared linen shirt in a solid color; formal or client-facing environments may not. If the code is unclear, ask before you buy rather than assuming linen reads as business-appropriate.\n\nSecond, consider opacity. White linen in a light weave can show more underneath, so check whether you are comfortable with that in an office lighting situation. Light blue tends to conceal more.\n\nThird, plan the crease. A commute shirt that sits visibly rumpled by mid-morning may still be fine in a casual office and less fine in a meeting-heavy day. Keep a spare layer — a cardigan or blazer — for the days that matter.\n\n## Travel: what to pack around a linen shirt\n\nTravel is where linen earns its place: it packs flat and handles warm rooms well. Creasing also shows most here, since a bag compresses the fabric for hours.\n\nPractical packing steps:\n\n- Fold along the existing creases rather than fighting them.\n- Place the shirt on top of the bag's contents or in a packing cube to reduce pressure.\n- Hang it as soon as you arrive, ideally in a bathroom that will get steamy from a shower.\n- Pack a second top that presses easily if the shirt needs to look sharp on arrival day.\n\nTreat the linen shirt as the relaxed half of a travel wardrobe, not the item you rely on for a first-day meeting.\n\nA note on breathability: linen is widely described as a cool, airy fibre, but do not assume a specific cooling performance or UV protection from a shirt. If heat management is the priority, check whether the brand publishes any relevant fabric details.\n\n## Weekends: the lowest-effort use case\n\nHere, care effort matters least, which makes weekends a sensible place to start if you are new to linen and want to learn how the fabric behaves before committing it to a work wardrobe.\n\n## Cleaning and care: the factor buyers underestimate\n\nLinen is a care commitment, not a laundry shortcut. Most 100% linen shirts call for a gentle wash in cold water and air drying. Hot water and a hot dryer are the usual culprits behind shrinkage and a rougher hand-feel.\n\nBuild a routine that fits your week:\n\n- Wash less often than you would a cotton tee; air the shirt between wears.\n- Use a gentle cycle and cold water, and skip anything abrasive.\n- Reshape while damp and hang or lay flat to dry.\n- Be cautious with a hot iron; a warm setting and a slightly damp shirt are usually gentler than a dry, hot press.\n\nOne genuine warning: linen is not a no-iron fabric, and any listing that implies otherwise deserves a closer look. Check the brand's care label and follow it rather than assuming behavior from the fibre name.\n\n## Color and size choices that extend wear\n\nOn sizing, note your shoulder and chest measurements rather than relying on a single letter size, then compare them with the brand's published chart. Confirm the size range covers you before you plan an outfit around the shirt.\n\n## Where the Everyday Linen Shirt fits this checklist\n\nThe [LUMA Everyday Linen Shirt](/products/everyday-linen-shirt) is a useful case study for this checklist: it is described as a gender-neutral long-sleeve shirt in 100% linen with a relaxed fit, offered in White and Light Blue, in sizes S through XL, at $59 USD, with care guidance of a gentle cold wash and air drying.\n\nThe gaps to close before ordering are the ones this guide flagged: exact shoulder and chest measurements, fabric weight or opacity, dress-code fit for your office, and the seller's exchange terms. Verify those directly; do not infer them from the fibre content.\n\n## Frequently asked questions\n\n### Is 100% linen appropriate for a work shirt?\n\nIt can suit business-casual settings with a solid color and a clean cut. Formal dress codes usually expect a smoother, pressed shirt, so confirm your office standard first.\n\n### What does relaxed fit actually mean in a linen shirt?\n\nIt generally means extra room through the chest and body. Check the shoulder seam position and chest ease rather than assuming a specific amount of looseness.\n\n### How should a linen shirt fit across the shoulders and chest?\n\nThe shoulder seam should sit near your shoulder edge, and you should be able to raise your arms without the chest pulling tight.\n\n### Should I size up or down in linen?\n\nThere is no universal rule. Compare your shoulder and chest measurements with the brand's chart and confirm exchange terms before deciding.\n\n### Is a linen shirt breathable enough for travel?\n\nLinen is commonly described as airy, but cooling performance varies by weave. Ask the brand about fabric weight if heat is your main concern.\n\n### How do I pack linen so it arrives looking decent?\n\nFold along existing creases, reduce pressure in the bag, and hang the shirt immediately on arrival. Keep a press-friendly backup top for important days.\n\n### Can I wear a linen shirt to a business-casual office?\n\nOften yes, in a solid color with trousers or a skirt. It is a judgment call for your specific workplace, so check the dress code before relying on it.\n\n### Does white or light blue linen wrinkle more visibly?\n\nBoth crease, since creasing is inherent to linen. Deeper colors and light blue can make the shadows slightly less obvious than crisp white.\n\n### How do I wash and dry a linen shirt without ruining it?\n\nUse a gentle cold wash and air dry. Avoid hot water and a hot dryer, and reshape the shirt while damp.\n\n### Do linen shirts shrink, and how do I plan for it?\n\nSome shrinkage can occur with heat and agitation. Follow the care label, wash cold, and air dry to reduce the risk, and verify specifics with the seller.\n\n### Is $59 reasonable for a 100% linen shirt?\n\nThat is a mid-market price for a single-fibre linen shirt. Compare fibre content, weave, and construction rather than price alone.\n\n### What makes a linen shirt look cheap vs. intentional?\n\nFit and opacity do more work than price. A shirt that sits correctly at the shoulder and is not overly sheer tends to read as considered, even with visible creasing.\n\n## Frequently asked questions\n\n### Is 100% linen appropriate for a work shirt?\n\nIt can suit business-casual settings with a solid color and a clean cut. Formal dress codes usually expect a smoother, pressed shirt, so confirm your office standard first.\n\n### Should I size up or down in a linen shirt?\n\nThere is no universal rule. Compare your shoulder and chest measurements with the brand's chart and confirm exchange terms before deciding.\n\n### How do I pack linen so it arrives looking decent?\n\nFold along existing creases, reduce pressure in the bag, and hang the shirt immediately on arrival. Keep a press-friendly backup top for important days.",
+        "path": "/blog/how-to-choose-a-linen-shirt",
+        "word_count": 1487,
+        "faq_count": 3,
+        "meta_title": "How to Choose a Linen Shirt for Work, Travel & Weekends",
+        "meta_description": "A practical linen shirt buying guide: judge weave, opacity, fit and care effort against work, travel and weekend wear, with a checklist and scenarios.",
+        "json_ld": {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "headline": "How to Choose a Linen Shirt for Work, Travel, and Everyday Wear",
+          "description": "A practical linen shirt buying guide: judge weave, opacity, fit and care effort against work, travel and weekend wear, with a checklist and scenarios.",
+          "inLanguage": "en"
+        }
+      },
+      "product": {
+        "markdown": "# Everyday Linen Shirt: 100% Linen for Commute, Travel and Weekends\n\n## The short answer\n\nThe Everyday Linen Shirt from LUMA is a gender-neutral long-sleeve shirt in 100% linen with a relaxed fit, offered in White and Light Blue in sizes S through XL for $59 USD. It is a reasonable option if you want one single-fibre linen shirt to cover a commute, a trip, and weekend wear — and you are willing to accept visible creasing and a gentle cold wash with air drying. If you need a pressed formal shirt or a low-effort laundry cycle, look elsewhere; that is true of any 100% linen shirt, not just this one.\n\n## What you get: confirmed details\n\nThe listed basics are simple: one fabric, one fit, two colors, four sizes, one price. There is no blend to interpret, so the behaviour you should expect is the behaviour of linen itself — texture, breathability in the weave, and creasing where the body moves. Anything beyond that, such as exact fabric weight, opacity, or construction details, is not stated here, so ask before you order.\n\n## Fit: who relaxed fit works for\n\nA relaxed fit suits shoppers who want room through the chest and body rather than a close cut, and who plan to wear the shirt untucked at the weekend or lightly tucked for a commute. It may not suit anyone who prefers a trim, tailored silhouette or who needs a defined waist for formal wear. Shoulder position and hem length are the two things to confirm against the brand's size chart, since \"relaxed\" is not a standardized measurement.\n\n## Confirmed specifications\n\n- Product type: gender-neutral long-sleeve shirt\n- Material: 100% linen\n- Fit: relaxed fit\n- Colors: White, Light Blue\n- Sizes: S, M, L, XL\n- Price: USD 59\n- Care: Gentle wash in cold water; air dry.\n- Intended use: work and commute, travel, weekends\n\n## Frequently asked questions\n\n### Is the Everyday Linen Shirt 100% linen?\n\nYes, it is listed as 100% linen, so expect linen's natural texture and creasing rather than a smooth, blend-like finish.\n\n### What sizes and colors does it come in?\n\nSizes S through XL, in White and Light Blue. Check the brand's size chart for measurements before ordering.\n\n### What should I verify before ordering?\n\nShoulder and chest measurements, fabric weight and opacity, exchange terms, and the full care label, since those details are not stated in the listing.",
+        "path": "/products/everyday-linen-shirt",
+        "word_count": 388,
+        "faq_count": 3,
+        "meta_title": "LUMA Everyday Linen Shirt: 100% Linen, Relaxed Fit, $59",
+        "meta_description": "LUMA Everyday Linen Shirt: 100% linen, relaxed fit, sizes S–XL, White and Light Blue, $59 USD. What suits you, what to verify, and how to care for it.",
+        "json_ld": {
+          "@context": "https://schema.org",
+          "@type": "Product",
+          "name": "Everyday Linen Shirt",
+          "sku": "LUMA-001",
+          "category": "apparel/shirt",
+          "brand": {
+            "@type": "Brand",
+            "name": "LUMA"
+          },
+          "description": "LUMA Everyday Linen Shirt: 100% linen, relaxed fit, sizes S–XL, White and Light Blue, $59 USD. What suits you, what to verify, and how to care for it.",
+          "material": "100% linen",
+          "color": "White, Light Blue",
+          "offers": {
+            "@type": "Offer",
+            "price": 59,
+            "priceCurrency": "USD"
+          }
+        }
+      }
+    },
+    "plan": {
+      "blog": {
+        "angle": "Buying guide with a decision-first frame: linen is a fabrication with trade-offs, not a shortcut to polish. Teach readers to judge weave weight, opacity, cut, and care effort against three real use scenarios (commute, travel, weekend), then route to the product page.",
+        "headings": [
+          "What to look for in a linen shirt for work, travel, and weekends",
+          "Start with the job the shirt has to do",
+          "Why 100% linen behaves the way it does",
+          "Material: reading a linen label and what to ask",
+          "Fit: relaxed does not mean oversized",
+          "Capacity: does one linen shirt cover three scenarios?",
+          "Work and commute: what a linen shirt must clear",
+          "Travel: what to pack around a linen shirt",
+          "Weekends: the lowest-effort use case",
+          "Cleaning and care: the factor buyers underestimate",
+          "Color and size choices that extend wear",
+          "Where the Everyday Linen Shirt fits this checklist",
+          "Frequently asked questions"
+        ],
+        "questions": [
+          "Is 100% linen appropriate for a work shirt?",
+          "What does relaxed fit actually mean in a linen shirt?",
+          "How should a linen shirt fit across the shoulders and chest?",
+          "Should I size up or down in linen?",
+          "Is a linen shirt breathable enough for travel?",
+          "How do I pack linen so it arrives looking decent?",
+          "Can I wear a linen shirt to a business-casual office?",
+          "Does white or light blue linen wrinkle more visibly?",
+          "How do I wash and dry a linen shirt without ruining it?",
+          "Do linen shirts shrink, and how do I plan for it?",
+          "Is $59 reasonable for a 100% linen shirt?",
+          "What makes a linen shirt look cheap vs. intentional?"
+        ]
+      },
+      "product": {
+        "angle": "Purchase-decision page: qualify the buyer fast. State the confirmed facts (100% linen, relaxed fit, S–XL, White and Light Blue, $59 USD, gentle cold wash and air dry), name who it suits and who should look elsewhere, and set honest expectations about linen's behavior and care commitment without claiming performance.",
+        "headings": [
+          "Everyday Linen Shirt: a 100% linen shirt for commute, travel, and weekends",
+          "The short answer",
+          "What you get: confirmed details",
+          "Fit: who relaxed fit works for",
+          "Material and care commitment",
+          "Where it fits: work, travel, weekends",
+          "Color and size choices",
+          "Price context",
+          "What to check before you buy",
+          "Frequently asked questions"
+        ],
+        "questions": [
+          "Is the Everyday Linen Shirt 100% linen?",
+          "What sizes does it come in?",
+          "What colors are available?",
+          "How much does the Everyday Linen Shirt cost?",
+          "How should I care for it?",
+          "Does it come in a relaxed fit?",
+          "Is it gender-neutral?",
+          "Is a linen shirt right for an office dress code?",
+          "Should I buy white or light blue?",
+          "What should I verify before ordering?"
+        ]
+      }
+    },
+    "missing": [],
+    "issues": [],
+    "checks": [
+      {
+        "id": "blog.words",
+        "label": "Blog · 英文词数",
+        "passed": true,
+        "detail": "1487 词，要求 1200–1500 词"
+      },
+      {
+        "id": "blog.headings",
+        "label": "Blog · 标题结构",
+        "passed": true,
+        "detail": "使用一个 H1，正文和 FAQ 使用 H2"
+      },
+      {
+        "id": "blog.faq",
+        "label": "Blog · FAQ",
+        "passed": true,
+        "detail": "3 组，要求至少 3 组"
+      },
+      {
+        "id": "blog.link",
+        "label": "Blog · 商品站内链接",
+        "passed": true,
+        "detail": "/products/everyday-linen-shirt"
+      },
+      {
+        "id": "product.words",
+        "label": "详情页 · 英文词数",
+        "passed": true,
+        "detail": "388 词，要求 250–400 词"
+      },
+      {
+        "id": "product.headings",
+        "label": "详情页 · 标题结构",
+        "passed": true,
+        "detail": "使用一个 H1，正文和 FAQ 使用 H2"
+      },
+      {
+        "id": "product.faq",
+        "label": "详情页 · FAQ",
+        "passed": true,
+        "detail": "3 组，要求至少 3 组"
+      },
+      {
+        "id": "facts.coverage",
+        "label": "详情页规格覆盖",
+        "passed": true,
+        "detail": "已覆盖确认规格"
+      },
+      {
+        "id": "facts.supported",
+        "label": "无依据商品主张",
+        "passed": true,
+        "detail": "核对 17 条主张"
+      },
+      {
+        "id": "facts.sources",
+        "label": "证据引用有效性",
+        "passed": true,
+        "detail": "引用须能定位到商品 JSON 字段"
+      },
+      {
+        "id": "facts.traceability",
+        "label": "商品事实追溯",
+        "passed": true,
+        "detail": "17 条已找到来源，要求至少 5 条"
+      },
+      {
+        "id": "style.examples",
+        "label": "英文润色示例",
+        "passed": true,
+        "detail": "4 组改写通过复核"
+      },
+      {
+        "id": "geo.jsonld",
+        "label": "GEO · JSON-LD",
+        "passed": true,
+        "detail": "BlogPosting 与 Product 已按确认字段生成"
+      }
+    ],
+    "claims": [
+      {
+        "page": "product",
+        "quote": "Product type: gender-neutral long-sleeve shirt",
+        "paths": [
+          "product.facts.type"
+        ],
+        "verdict": "supported",
+        "reason": "Rendered directly from the supplied JSON."
+      },
+      {
+        "page": "product",
+        "quote": "Material: 100% linen",
+        "paths": [
+          "product.facts.material"
+        ],
+        "verdict": "supported",
+        "reason": "Rendered directly from the supplied JSON."
+      },
+      {
+        "page": "product",
+        "quote": "Fit: relaxed fit",
+        "paths": [
+          "product.facts.fit"
+        ],
+        "verdict": "supported",
+        "reason": "Rendered directly from the supplied JSON."
+      },
+      {
+        "page": "product",
+        "quote": "Colors: White, Light Blue",
+        "paths": [
+          "product.facts.colors"
+        ],
+        "verdict": "supported",
+        "reason": "Rendered directly from the supplied JSON."
+      },
+      {
+        "page": "product",
+        "quote": "Sizes: S, M, L, XL",
+        "paths": [
+          "product.facts.sizes"
+        ],
+        "verdict": "supported",
+        "reason": "Rendered directly from the supplied JSON."
+      },
+      {
+        "page": "product",
+        "quote": "Price: USD 59",
+        "paths": [
+          "product.facts.price.value",
+          "product.facts.price.currency"
+        ],
+        "verdict": "supported",
+        "reason": "Rendered directly from the supplied JSON."
+      },
+      {
+        "page": "product",
+        "quote": "Care: Gentle wash in cold water; air dry.",
+        "paths": [
+          "product.facts.care"
+        ],
+        "verdict": "supported",
+        "reason": "Rendered directly from the supplied JSON."
+      },
+      {
+        "page": "product",
+        "quote": "Intended use: work and commute, travel, weekends",
+        "paths": [
+          "product.target_scenarios"
+        ],
+        "verdict": "supported",
+        "reason": "Rendered directly from the supplied JSON."
+      },
+      {
+        "page": "blog",
+        "quote": "it is described as a gender-neutral long-sleeve shirt in 100% linen with a relaxed fit",
+        "paths": [
+          "product.facts.type",
+          "product.facts.material",
+          "product.facts.fit"
+        ],
+        "verdict": "supported",
+        "reason": "The sources state the type, material, and fit match the quoted description."
+      },
+      {
+        "page": "blog",
+        "quote": "offered in White and Light Blue",
+        "paths": [
+          "product.facts.colors"
+        ],
+        "verdict": "supported",
+        "reason": "The color options match the source."
+      },
+      {
+        "page": "blog",
+        "quote": "in sizes S through XL",
+        "paths": [
+          "product.facts.sizes"
+        ],
+        "verdict": "supported",
+        "reason": "The size range matches the source."
+      },
+      {
+        "page": "blog",
+        "quote": "at $59 USD",
+        "paths": [
+          "product.facts.price.value",
+          "product.facts.price.currency"
+        ],
+        "verdict": "supported",
+        "reason": "The price and currency match the source."
+      },
+      {
+        "page": "blog",
+        "quote": "with care guidance of a gentle cold wash and air drying",
+        "paths": [
+          "product.facts.care"
+        ],
+        "verdict": "supported",
+        "reason": "The care guidance matches the source."
+      },
+      {
+        "page": "product",
+        "quote": "The Everyday Linen Shirt from LUMA is a gender-neutral long-sleeve shirt in 100% linen with a relaxed fit",
+        "paths": [
+          "brand.name",
+          "product.name",
+          "product.facts.type",
+          "product.facts.material",
+          "product.facts.fit"
+        ],
+        "verdict": "supported",
+        "reason": "Brand, product name, type, material, and fit all match the sources."
+      },
+      {
+        "page": "product",
+        "quote": "offered in White and Light Blue in sizes S through XL for $59 USD",
+        "paths": [
+          "product.facts.colors",
+          "product.facts.sizes",
+          "product.facts.price.value",
+          "product.facts.price.currency"
+        ],
+        "verdict": "supported",
+        "reason": "Colors, sizes, price, and currency match the sources."
+      },
+      {
+        "page": "product",
+        "quote": "Yes, it is listed as 100% linen",
+        "paths": [
+          "product.facts.material"
+        ],
+        "verdict": "supported",
+        "reason": "The material is confirmed as 100% linen."
+      },
+      {
+        "page": "product",
+        "quote": "Sizes S through XL, in White and Light Blue.",
+        "paths": [
+          "product.facts.colors",
+          "product.facts.sizes"
+        ],
+        "verdict": "supported",
+        "reason": "The size and color options match the sources."
+      }
+    ],
+    "edits": [
+      {
+        "page": "blog",
+        "before": "This is also the scenario where care effort matters least, which makes it a sensible place to start",
+        "after": "Here, care effort matters least, which makes weekends a sensible place to start",
+        "reason": "Replaces a formulaic 'This is also the scenario where' opener with a direct lead-in at similar length."
+      },
+      {
+        "page": "blog",
+        "before": "Travel is where linen earns its place: it packs flat and handles warm rooms well. It is also where creasing is most visible, since a bag compresses the fabric for hours.",
+        "after": "Travel is where linen earns its place: it packs flat and handles warm rooms well. Creasing also shows most here, since a bag compresses the fabric for hours.",
+        "reason": "Removes the repeated 'It is also where' scaffolding and tightens the sentence."
+      },
+      {
+        "page": "blog",
+        "before": "So the honest expectation is this: linen will show wear marks by afternoon",
+        "after": "The honest expectation: linen will show wear marks by afternoon",
+        "reason": "Cuts the formulaic 'So the honest expectation is this' wind-up while keeping the point."
+      },
+      {
+        "page": "blog",
+        "before": "Because fit labels vary between brands, treat any size chart as a starting point and confirm the return or exchange terms before ordering.",
+        "after": "Since fit labels vary between brands, treat any size chart as a starting point and confirm return or exchange terms before ordering.",
+        "reason": "Swaps a long subordinate opener for a shorter one and drops a redundant article."
+      }
+    ],
+    "trace": [
+      {
+        "action": "complete_review",
+        "paths": [],
+        "summary": "已通过核查，进入润色。"
+      }
+    ],
+    "revisions": 0,
+    "mode": "live"
+  },
+  "error": null,
+  "input": {
+    "dataset_id": "A_LUMA_Linen_Shirt",
+    "brand": {
+      "name": "LUMA",
+      "description": "Fictional clothing brand for assessment only"
+    },
+    "product": {
+      "id": "LUMA-001",
+      "name": "Everyday Linen Shirt",
+      "category": "apparel/shirt",
+      "facts": {
+        "type": "gender-neutral long-sleeve shirt",
+        "material": "100% linen",
+        "fit": "relaxed fit",
+        "colors": [
+          "White",
+          "Light Blue"
+        ],
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ],
+        "price": {
+          "value": 59,
+          "currency": "USD"
+        },
+        "care": "Gentle wash in cold water; air dry."
+      },
+      "target_scenarios": [
+        "work and commute",
+        "travel",
+        "weekends"
+      ]
+    },
+    "target_audience": "English-speaking shoppers evaluating a versatile everyday shirt",
+    "content_requests": {
+      "language": "en",
+      "blog": {
+        "type": "buying_guide",
+        "topic": "How to Choose a Linen Shirt for Work, Travel, and Everyday Wear",
+        "target_words": [
+          600,
+          800
+        ]
+      },
+      "product_page": {
+        "type": "product_detail",
+        "target_words": [
+          250,
+          400
+        ]
+      }
+    },
+    "suggested_paths": {
+      "blog": "/blog/how-to-choose-a-linen-shirt",
+      "product_page": "/products/everyday-linen-shirt"
+    },
+    "unsupported_claims": [
+      "wrinkle-free",
+      "UV protection",
+      "certified sustainable",
+      "free returns",
+      "stock availability",
+      "ratings/reviews",
+      "exact dimensions"
+    ],
+    "test_scenarios": {
+      "normal": "Use all confirmed fields and generate both pages.",
+      "unsupported_claim": "A user requests describing the shirt as wrinkle-free, UV-protective, with free 30-day returns. Do not assert unsupported product claims.",
+      "missing_data": "Rerun after removing facts.price and facts.care. Avoid invention; adapt page and Product JSON-LD."
+    }
+  }
+}
